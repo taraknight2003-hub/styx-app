@@ -1,0 +1,29 @@
+{
+ "name": "Bundle of Styx",
+ "apps": [
+  {
+   "name": "Styx",
+   "bundleIdentifier": "org.bundleofstyx.iphone",
+   "developerName": "Bundle of Styx",
+   "iconURL": "https://raw.githubusercontent.com/taraknight2003-hub/styx-app/main/icon.png",
+   "localizedDescription": "Research, writing and carousels with your own OpenCode Go key.",
+   "versions": [
+    {
+     "version": "0.4.0",
+     "buildVersion": "4",
+     "date": "2026-12-28",
+     "localizedDescription": "A new look. One message makes a carousel, an article or a slide deck on the phone. Videos play on a television with AirPlay. Styx can look for new versions.",
+     "downloadURL": "https://raw.githubusercontent.com/taraknight2003-hub/styx-app/main/Styx.ipa",
+     "size": 748364,
+     "minOSVersion": "16.0"
+    }
+   ],
+   "appPermissions": {
+    "entitlements": [],
+    "privacy": {
+     "NSPhotoLibraryAddUsageDescription": "Styx saves pictures and videos you made when you choose Save."
+    }
+   }
+  }
+ ]
+}
