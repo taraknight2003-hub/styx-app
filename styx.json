@@ -9,12 +9,12 @@
    "localizedDescription": "Research, writing and carousels with your own OpenCode Go key.",
    "versions": [
     {
-     "version": "0.4.0",
-     "buildVersion": "4",
+     "version": "0.5.0",
+     "buildVersion": "5",
      "date": "2026-12-28",
-     "localizedDescription": "A new look. One message makes a carousel, an article or a slide deck on the phone. Videos play on a television with AirPlay. Styx can look for new versions.",
+     "localizedDescription": "Styx can now search the open web, read today's news, and read any page you paste a link to. It keeps a copy of the pages an answer cites, on the phone and at the Internet Archive. Ask it to get the images from a page, or for free photographs of someone. It can put what it makes into the Bundle of Styx creative suite and take files from there. Reels are made as upright slides.",
      "downloadURL": "https://raw.githubusercontent.com/taraknight2003-hub/styx-app/main/Styx.ipa",
-     "size": 748364,
+     "size": 852882,
      "minOSVersion": "16.0"
     }
    ],
