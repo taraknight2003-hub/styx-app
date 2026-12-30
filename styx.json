@@ -9,12 +9,12 @@
    "localizedDescription": "Research, writing and carousels with your own OpenCode Go key.",
    "versions": [
     {
-     "version": "0.5.0",
-     "buildVersion": "5",
-     "date": "2026-12-28",
-     "localizedDescription": "Styx can now search the open web, read today's news, and read any page you paste a link to. It keeps a copy of the pages an answer cites, on the phone and at the Internet Archive. Ask it to get the images from a page, or for free photographs of someone. It can put what it makes into the Bundle of Styx creative suite and take files from there. Reels are made as upright slides.",
+     "version": "12.3.0",
+     "buildVersion": "1203",
+     "date": "2026-12-29",
+     "localizedDescription": "Styx 12.3 connects the phone to your own computer. In Settings, open My computer and paste the address from Styx Coder, under Suite. Styx can then find and use the photos and videos on that computer and work in DesignCraft, LightCraft, FilmCraft, SoundCraft, DeckCraft, WordCraft, PdfCraft and CADCraft. Pictures those programs make appear in the answer. Finding and looking happen without asking when auto mode is on; anything that makes or changes something asks first. The computer has to be on, with Styx Coder running. The plus menu has From my computer. Settings is rebuilt in groups, and Settings, My computer, Writing Desk and Images and video each open on an archive photograph. Remove keys now asks before it removes anything. GitHub, the suite folder and Writing Desk from 12.2 are still here.",
      "downloadURL": "https://raw.githubusercontent.com/taraknight2003-hub/styx-app/main/Styx.ipa",
-     "size": 852882,
+     "size": 1752108,
      "minOSVersion": "16.0"
     }
    ],
